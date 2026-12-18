@@ -51,8 +51,9 @@ that the opening `~` follows whitespace and the closing `~` precedes it, so
 
 This made the handler local and stateless, like the emphasis handler, and the
 marker machinery disappeared from both the specification and the code, along
-with a class of bugs the implementation reviews had found: genuine private-use
-characters mistaken for markers, and unmatched markers left in the output. The
+with the problems the implementation reviews had raised about it: width
+calculations that had to be corrected to keep genuine private-use characters,
+and the risk of an unmatched marker being left in the output. The
 rest of the section follows from the same rule. A subscript inside a subscript
 needs no rule of its own: the inner one stays Markdown, which leaves an
 unescaped `~` in the outer content, so the outer one is serialized, just as

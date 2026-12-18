@@ -2,7 +2,7 @@ Final project written defense
 =============================
 
 * Name: Zhexenbiyev Arsen
-* GitHub userid: `ASPLightNext` (commits to CodeChat Editor as `Arsen-kbtu`)
+* GitHub userid: `ASPLightNext`
 * Project 1: htmd: subscript support
 * Project 2: CodeChat Editor: `<fragment>` for Markdown 2
 
